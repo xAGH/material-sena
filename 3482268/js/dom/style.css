@@ -1,0 +1,17 @@
+.destacado {
+    color: white;
+    background-color: seagreen;
+    font-weight: bold;
+}
+
+.oculto {
+    display: none;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border: 2px solid black;
+    border-radius: 24px;
+}
