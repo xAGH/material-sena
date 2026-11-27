@@ -1,0 +1,9 @@
+.resaltada {
+    border: 10px gold solid;
+}
+
+#caja {
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+}
