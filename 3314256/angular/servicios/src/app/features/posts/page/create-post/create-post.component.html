@@ -1,0 +1,8 @@
+<button (click)="createPost()">Crear post</button>
+
+@if (post() !== null) {
+<p>{{post()?.title}}</p>
+<p>{{post()?.body}}</p>
+<p>Id: {{post()?.id}}</p>
+<p>UserId: {{post()?.userId}}</p>
+}

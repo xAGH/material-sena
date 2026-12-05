@@ -1,0 +1,35 @@
+# Indica que servicios se van a crear
+services:
+    bd:
+        image: postgres:18-alpine
+        env_file: .env
+        #environment:
+        #    - POSTGRES_PASSWORD=test
+        #    - POSTGRES_DB=test
+        expose:
+            - 5432
+        volumes:
+            - "bd_data:/var/lib/postgresql/18/docker"
+            - "./api/data.sql:/docker-entrypoint-initdb.d/init.sql"
+        
+    api:
+        # Configuración de ese servicio
+        build: ./api
+        ports:
+            - "3000:3000"
+        env_file: .env
+        depends_on:
+            - bd
+
+    #front:
+        # ...    
+
+# Indica que volúmenes se van a crear
+volumes:
+    bd_data:
+        # Configuración del volumen
+
+# Indica que redes se van a crear
+# networks:
+    # internal:
+        # Configuración de la red

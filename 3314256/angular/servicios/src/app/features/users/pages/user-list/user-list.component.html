@@ -1,0 +1,9 @@
+@if (users.isLoading()) {
+<h1>Cargando usuarios</h1>
+} @else if (users.error()) {
+<h1>Error obteniendo usuarios</h1>
+} @else {
+@for (user of users.value(); track user.id) {
+<app-user-card [user]="user"></app-user-card>
+}
+}

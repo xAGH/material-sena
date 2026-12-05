@@ -1,0 +1,14 @@
+<article [class.seleccionado]="seleccionado()">
+
+  <h3>{{user().name | uppercase }}</h3>
+  <p>Email: {{user().email}}</p>
+  <p>Edad: {{user().age}}</p>
+  <p>Precio: {{30000 | currency:"GBP":"code":"5.2-10"}}</p>
+  <p>{{date | date:"short"}}</p>
+
+  <p>{{ 3601 | duracion }}</p>
+
+  <button (click)="seleccionarUsuario(user(), $event)">Seleccionar</button>
+  <ng-content />
+
+</article>
